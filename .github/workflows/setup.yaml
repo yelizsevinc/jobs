@@ -11,7 +11,7 @@ on:
     inputs:
       project_title:
         description: "Name of the project board"
-        default: "Job Applications"
+        default: "Jobs"
       city:
         description: "Default City in the form, for example Berlin, DE"
         default: "Stockholm, SE"
@@ -20,7 +20,7 @@ on:
         default: "Europe/Stockholm"
       reminder_time:
         description: "Daily follow-up reminders, local time (HH:MM)"
-        default: "09:23"
+        default: "10:10"
       summary_day:
         description: "Weekly summary day"
         type: choice
@@ -28,7 +28,7 @@ on:
         default: "Monday"
       summary_time:
         description: "Weekly summary, local time (HH:MM)"
-        default: "08:17"
+        default: "10:00"
       follow_up_days:
         description: "Days without news before a follow-up reminder"
         default: "10"
@@ -41,7 +41,7 @@ on:
         default: true
       salary_placeholder:
         description: "Example in the Salary range field, for example 60k-80k EUR/year"
-        default: "70000-110000 SEK/month"
+        default: "0"
       dry_run:
         description: "Dry run: only show what would change"
         type: boolean

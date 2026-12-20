@@ -6,16 +6,16 @@
 # --- The setup asks for these ---
 
 # Name of the project board
-projectTitle: Job Applications
+projectTitle: Jobs
 # Default City in the new application form
 city: "Stockholm, SE"
 # Your time zone (a name from https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
 timezone: Europe/Stockholm
 # Daily follow-up reminders, local time (HH:MM)
-reminderTime: "09:23"
+reminderTime: "10:10"
 # Weekly summary: day and local time
 summaryDay: Monday
-summaryTime: "08:17"
+summaryTime: "10:00"
 # Daily setup check (Doctor), local time
 doctorTime: "09:41"
 # Days without a "Last update" before an In progress application needs a follow-up
@@ -25,7 +25,7 @@ ghostedDays: 30
 # Days before the token expires when the Doctor warns you
 tokenWarnDays: 14
 # Example in the Salary range field of the form
-salaryPlaceholder: "70000-110000 SEK/month"
+salaryPlaceholder: "0"
 # Count this copy: add 1 to Horizon's public install counter (https://horizon.mcansevinc.workers.dev/badge)
 # once, when the setup makes the board.
 # Nothing else is sent. false: never.

@@ -2,10 +2,10 @@ name: Follow-up reminder
 
 on:
   schedule:
-    # every day, 09:23 Europe/Stockholm: made by the setup from reminderTime in config.yaml
+    # every day, 10:10 Europe/Stockholm: made by the setup from reminderTime in config.yaml
     # (one line for each UTC offset of the time zone; the script runs for today's)
-    - cron: "23 7 * * *"
-    - cron: "23 8 * * *"
+    - cron: "10 8 * * *"
+    - cron: "10 9 * * *"
   workflow_dispatch:
 
 permissions:

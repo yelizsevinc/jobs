@@ -2,10 +2,10 @@ name: Weekly summary
 
 on:
   schedule:
-    # Mondays, 08:17 Europe/Stockholm: made by the setup from summaryTime and summaryDay in config.yaml
+    # Mondays, 10:00 Europe/Stockholm: made by the setup from summaryTime and summaryDay in config.yaml
     # (one line for each UTC offset of the time zone; the script runs for today's)
-    - cron: "17 6 * * 1"
-    - cron: "17 7 * * 1"
+    - cron: "0 8 * * 1"
+    - cron: "0 9 * * 1"
   workflow_dispatch:
 
 permissions:

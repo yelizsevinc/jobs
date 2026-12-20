@@ -1,82 +1,52 @@
-<!-- horizon: the README of the template -->
-
-<div align="center">
-<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/v1/brand/motion/horizon-banner-dark.gif">
-  <img src="docs/assets/v1/brand/motion/horizon-banner-light.gif" alt="Horizon" width="100%">
-</picture>
-
-**Track your job search in a private Github repository.**
-
-[![Boards created](https://img.shields.io/endpoint?url=https%3A%2F%2Fhorizon.mcansevinc.workers.dev%2Fbadge)](https://github.com/can-sevinc/horizon) [![Stars](https://img.shields.io/github/stars/can-sevinc/horizon?style=for-the-badge&labelColor=36435C&color=F2C85B)](https://github.com/can-sevinc/horizon/stargazers) [![License](https://img.shields.io/github/license/can-sevinc/horizon?style=for-the-badge&label=license&labelColor=36435C&color=F2C85B)](LICENSE)
-
-Each application is an issue and a card on a project board. Github Actions keep everything up to date. No server, no subscription.
-
-[Get started](#setup) · [Features](#features) · [Documentation](https://can-sevinc.github.io/horizon/)
-
-</div>
-
-## Features
-
-<!-- GIF: the bookmark on a job post -->
-- <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/v1/icons/icon-save-dark.svg"><img src="docs/assets/v1/icons/icon-save-light.svg" alt="" width="24" height="24"></picture> **Save jobs in one click.** A bookmark picks up the company, position, link, and description from Linkedin, Greenhouse, Lever, Ashby, Workday, Teamtailor, and [other sites](docs/supported-sites.md).
-
-<!-- GIF: a card moving on the board -->
-- <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/v1/icons/icon-board-dark.svg"><img src="docs/assets/v1/icons/icon-board-light.svg" alt="" width="24" height="24"></picture> **The board updates itself.** New issues become cards, and closing an issue sets the right status.
-
-<!-- GIF: /interview and /next in an issue -->
-- <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/v1/icons/icon-commands-dark.svg"><img src="docs/assets/v1/icons/icon-commands-light.svg" alt="" width="24" height="24"></picture> **Comment commands.** `/interview`, `/next 2026-12-01 call`, `/offer`, `/rejected` and a few more. They also work in the Github mobile app.
-
-<!-- GIF: a weekly summary -->
-- <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/v1/icons/icon-reminders-dark.svg"><img src="docs/assets/v1/icons/icon-reminders-light.svg" alt="" width="24" height="24"></picture> **Reminders and weekly summaries.** Get follow-up reminders, see the companies that went quiet, and get your weekly stats every Monday.
-
-- <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/v1/icons/icon-transfer-dark.svg"><img src="docs/assets/v1/icons/icon-transfer-light.svg" alt="" width="24" height="24"></picture> **Import and export.** Bring your old spreadsheet, and export everything as JSON or CSV any time.
-
-- <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/v1/icons/icon-skills-dark.svg"><img src="docs/assets/v1/icons/icon-skills-light.svg" alt="" width="24" height="24"></picture> **AI agent skills.** Interview prep, CV tailoring, follow-up emails, offer comparisons and [more skills](docs/skills.md).
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/v1/brand/horizon-divider-dark.svg">
-    <img src="docs/assets/v1/brand/horizon-divider-light.svg" alt="" width="640">
-  </picture>
+<p align="right">
+  <a href="https://github.com/can-sevinc/horizon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/brand/attribution/powered-by-horizon-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/brand/attribution/powered-by-horizon-light.svg" alt="Powered by Horizon" width="169" height="34"></picture></a>
 </p>
 
-## Setup
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/brand/horizon-mark-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/brand/horizon-mark-light.svg" alt="" width="40" height="40"></picture> Job applications
 
-**In your browser:** Click [Use this template](https://github.com/can-sevinc/horizon/generate), select **Private**, and follow the **Finish the setup** issue in your new repository.
+My job search, tracked with [Horizon](https://github.com/can-sevinc/horizon). Each application is an issue and a card on the [project board](https://github.com/yelizsevinc/jobs/projects).
 
-**In your terminal:** Requires `gh` and `git`.
+> <picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-privacy-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-privacy-light.svg" alt="" width="24" height="24"></picture> Keep this repository private. The issues have your applications, notes, and salaries.
 
-```bash
-gh repo create job-applications --private --template can-sevinc/horizon --clone
-cd job-applications
-bash scripts/setup.sh
-```
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-save-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-save-light.svg" alt="" width="24" height="24"></picture> Add an application
 
-See the [setup guide](docs/setup.md).
+- Click the bookmark on a job post. The form opens with the details filled in.
+- On your phone, or for a recruiter message: [new application form](https://github.com/yelizsevinc/jobs/issues/new?template=application.yaml).
+- To save a job for later, set **Stage** to **Wishlist**.
 
-When the Horizon template changes, the **Update** workflow opens a pull request in your copy. [How updates work](docs/updates.md).
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/brand/dividers/horizon-divider-right-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/brand/dividers/horizon-divider-right-light.svg" alt="" width="640"></picture></p>
 
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-commands-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-commands-light.svg" alt="" width="24" height="24"></picture> Update an application
 
-## Privacy
+Move the card on the [board](https://github.com/yelizsevinc/jobs/projects), or start a comment with a command:
 
-Your applications, notes, and salary details stay in your private repository. Setup refuses to run in a public repository, and a daily check warns you if its visibility changes.
+| Command | What it does |
+| --- | --- |
+| `/interview` | Interview notes. Adds 1 to **Interviews**. |
+| `/next 2026-12-01 call them` | Plans the next step |
+| `/applied` | You applied for a wishlist job |
+| `/hold` | Puts the application on hold |
+| `/offer` | You got an offer |
+| `/followedup` | You sent a follow-up |
+| `/withdraw` | You stopped the process |
+| `/rejected` | They said no. Closing the issue does the same. |
 
-When setup creates your board, it sends one event to the optional [usage counter](https://horizon.mcansevinc.workers.dev/badge). The event doesn't include your repository name, username, or application data. Set `telemetry: false` in [`config.yaml`](config.yaml) to turn it off.
+Every new issue gets a comment with the full list. To change the comments that the commands write, edit the files in [`templates/comments`](templates/comments).
 
-## Configuration
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/brand/dividers/horizon-divider-offset-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/brand/dividers/horizon-divider-offset-light.svg" alt="" width="640"></picture></p>
 
-Set your time zone, reminder times, statuses, fields, and labels in [`config.yaml`](config.yaml). Run setup again to apply changes.
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-board-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-board-light.svg" alt="" width="24" height="24"></picture> What happens by itself
 
-## Development
+- A reminder comment when an application needs a follow-up
+- The `ghosted` label when an application gets no answer
+- A [weekly summary](https://github.com/yelizsevinc/jobs/issues?q=label%3Asummary) every Monday
+- A daily check of the setup. Problems show up as an issue with the `maintenance` label.
+- A pull request when a new version of Horizon is out
 
-```bash
-node --test "tests/*.test.js"
-```
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/brand/dividers/horizon-divider-left-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/brand/dividers/horizon-divider-left-light.svg" alt="" width="640"></picture></p>
 
-See [`AGENTS.md`](AGENTS.md) for coding agent instructions.
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-settings-dark.svg"><img src="https://can-sevinc.github.io/horizon/assets/v1/icons/icon-settings-light.svg" alt="" width="24" height="24"></picture> Settings and more
 
-## License
+Your settings are in [`config.yaml`](config.yaml). `telemetry: false` turns off the anonymous install counter, which only adds 1 once, at setup. After a change, run [Actions > Setup](https://github.com/yelizsevinc/jobs/actions/workflows/setup.yaml).
 
-[MIT](LICENSE)
+Export, import, periods, and everything else: https://can-sevinc.github.io/horizon/
